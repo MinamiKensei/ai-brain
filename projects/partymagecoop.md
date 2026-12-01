@@ -1,4 +1,4 @@
-# PartyMageCoop (cập nhật 2026-11-28)
+# PartyMageCoop (cập nhật 2026-12-01)
 
 Mục tiêu duy nhất hiện tại. Game phép thuật co-op hỗn loạn, UE 5.8 C++, Listen Server, friendly fire.
 Code: `D:\Train_Video\PartyMageCoop`; kế hoạch: `Docs/ROADMAP_1_NAM.md`.
@@ -12,3 +12,4 @@ Code: `D:\Train_Video\PartyMageCoop`; kế hoạch: `Docs/ROADMAP_1_NAM.md`.
 - 2026-11-28: người dùng sợ game Unreal nặng với máy người chơi, đã nhờ chỉnh `Config/DefaultEngine.ini` cho nhẹ (TAA thay TSR, tắt motion blur, Nanite, SSR). Lumen và Virtual Shadow Maps vốn tắt sẵn. Chạy `-game -nullrhi` thấy cấu hình được nạp; **chưa đo FPS** (dự án chưa có map/Content), chưa commit trong repo game.
 - 2026-11-28: cân nhắc Unity. Claude đề xuất ở lại Unreal, xét lại cuối 1/2027 bằng bản thử 2 người chơi qua mạng + đo FPS trên máy yếu (người dùng chưa chốt). Điểm nghiêng về Unity: nhẹ máy hơn, code dạng chữ nên AI làm việc dễ hơn.
 - Phí Unreal (xem trang EULA 2026-11-28): 5% phần doanh thu gộp trọn đời vượt $1 triệu mỗi game (gộp trước phí Steam, không tính VAT/thuế bán hàng); miễn quý nào game thu dưới $10.000 và doanh thu trên Epic Games Store; 3,5% nếu đạt điều kiện "Launch Everywhere with Epic".
+- 2026-12-01: lịch đổi theo yêu cầu: học 12/2026-1/2027, Xưởng game trong PartyMageCoop 2/2027, làm game theo lộ trình từ 3/2027 (đã ghi vào ROADMAP_1_NAM.md, chưa commit repo game).
