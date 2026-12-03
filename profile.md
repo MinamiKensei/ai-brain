@@ -8,3 +8,4 @@
 - Giao tiếp bằng tiếng Việt.
 - Trả lời ngắn gọn, đi thẳng vào việc, tốn ít token; chỉ đọc phần file cần.
 - Không dùng subagent/session phụ khi chưa được yêu cầu.
+- Tái tạo skill/hiệu ứng từ anime: bám bản gốc tối đa (so từng khung), nhưng gameplay dễ nhìn trước: không chớp trắng/đen toàn màn hình (2026-12-03). Thích được gửi ảnh so sánh từng cặp gốc | bản làm.
