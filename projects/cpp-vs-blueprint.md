@@ -1,0 +1,2 @@
+- 2026-12-02: Báo cáo Word Phần 3 (C++ vs Blueprint) ở D:\học tập\BaoCao_CppVsBP (tạo lại bằng tao_bao_cao.py). Số liệu chính còn SƠ BỘ (map khối xám, 180 lần, D:\video\kong2202\KetQua_SoBo_KhoiXam); 3 kịch bản khác đề cương.
+- 2026-12-03: Đã sửa văn phong đỡ AI & dễ thuyết trình trực tiếp trên D:\học tập\BaoCao_CppVsBlueprint_UE5.docx (giữ nguyên 14 video OLE & 54 ảnh, bỏ dòng khai báo Claude/mục 4.5 Hậu cần/ý AI ở 4.4, sửa Hình 21, thêm Tóm tắt, tách 4 tiêu đề mục 4.1) và tạo phiếu thuyết trình D:\học tập\GhiChu_ThuyetTrinh_CppVsBlueprint.docx.
