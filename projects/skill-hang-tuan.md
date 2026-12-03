@@ -2,7 +2,7 @@
 
 Từ 2026-12-03: một kênh chat riêng, mỗi tuần làm một skill. Thư mục làm việc: `D:\học tập\skill-hang-tuan\` (mỗi tuần một thư mục con).
 
-## Tuần 1 — Explosion (Megumin, KonoSuba) — xong 2026-12-03
+## Tuần 1-3 — Explosion (Megumin, KonoSuba) — bản đầu 2026-12-03, user kéo dài 2-3 tuần để làm hoàn hảo nhất có thể
 - Skill: `~/.claude/skills_library/ue5-megumin-explosion/` (SKILL.md, scripts, C++ nhân vật test, SPEC, LESSONS). Bản làm việc + ảnh: `D:\học tập\skill-hang-tuan\tuan-1-explosion-megumin\`.
 - UE 5.8 Niagara qua editor MCP trong sandbox `D:\Train_Video\VFXTrain`: 6 hệ `NS_MG_*` (5 ở điểm nổ + 1 ở người niệm), vật liệu `M_MegCircle2`, `M_MegGlowDisc`, `M_MegFire3`, `M_MegSmoke2`, `M_MegGlowFX`.
 - Chuẩn so sánh: GIF movie người dùng gửi (tháp 7 vòng đỏ dưới vòng đỉnh lớn, cột sáng, tia giáng, impact frame đỏ, vòm → cầu lửa).
