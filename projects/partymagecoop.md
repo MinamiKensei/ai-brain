@@ -1,4 +1,14 @@
-# PartyMageCoop (cập nhật 2026-12-11)
+# PartyMageCoop (cập nhật 2026-12-16)
+
+- **2026-12-16 — Chuyển engine sang Unity 6.7 LTS (`6000.7`, URP Unlit, NGO 2.x):** Dự án mới đặt tại `E:\PartyMageCoop_Unity` (giữ bản UE cũ tại `D:\Train_Video\PartyMageCoop` làm lưu trữ). Bộ khởi tạo, bản đồ 6 scene, sổ tay Unity 6.7, bản tải asset riêng & web học tập 20 bài nằm tại `E:\Dự án game\PartyMageCoop_Unity_Kit\` (bản web học tập sao lưu tại `E:\Dự án game\Học làm PartyMageCoop — Unity 6.7 LTS.html`).
+  - **Phạm vi khóa cứng:** 1–5 người Co-op 1P, 5 Chương Giải Cứu Hoàng Tử (6 scene độc lập: `Kingdom` + `Chapter1..5`), **4 Quái Sương Đêm** trong sương `10→25 m` ban đêm, sinh tồn Bánh mì/Phở, Hóa Xác & Vác Xác `G` (`65%` = `3.9 m/s`), 4 Thử thách Random (Ch.4–5). Bộ `StarterFiles` có sẵn **5 Shader + 32 Script C# + `link.xml` + 5 CSV + script Blender**.
+  - **Bỏ hoàn toàn hệ phản ứng nguyên tố (chốt 16/12/2026):** Không làm bảng 19 phản ứng chồng trạng thái vì rườm rà; tạo phép trực tiếp gọn nhẹ từ 5 CSV (`20 phép Beta` / `44 phép + 3 Mythical Full`).
+  - **Closed Beta Tháng 5/2027:** Trọn Vương Quốc + Chương 1 (`Granitea` 2 Phase) + 20 phép trực tiếp (có Bão Tuyết Legendary) + `Fog Stalker` + Save/Load Host + Steam P2P (`AppID 480`).
+  - **Mốc phần cứng:** Client tối thiểu Intel UHD 620 / 8 GB RAM (`Low 720p 30–45 FPS`, `≤ 2.2 GB RAM`, Texture `≤ 400 MB`, `maxServerMagicZones = 8`); Dev RTX 3060 / 32 GB RAM (`High 1080p 60+ FPS`).
+  - **Mỹ thuật Vương Quốc:** Cầu vòm đá nhiều nhịp (Multi-arch Viaduct), đá vôi kem `#DDD7C7`, mái chóp xanh đá phiến `#4C5F70`, đồi cỏ rêu + 30% tán cây hoa hồng phấn `#E59FB0` (nhân `_BaseColor`, 0 MB VRAM thêm), 6 khối núi tuyết hậu cảnh (`VistaLandmarks`, `Far Clip ≥ 350 m`).
+
+---
+## Lịch sử giai đoạn UE 5.8 cũ (lưu trữ tham khảo)
 
 Mục tiêu duy nhất hiện tại. Game phép thuật co-op hỗn loạn, UE 5.8 C++, Listen Server, friendly fire.
 Code: `D:\Train_Video\PartyMageCoop`; kế hoạch: `Docs/ROADMAP_1_NAM.md`.
