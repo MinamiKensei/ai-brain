@@ -6,6 +6,7 @@
   - **Closed Beta Tháng 5/2027:** Trọn Vương Quốc + Chương 1 (`Granitea` 2 Phase) + 20 phép trực tiếp (có Bão Tuyết Legendary) + `Fog Stalker` + Save/Load Host + Steam P2P (`AppID 480`).
   - **Mốc phần cứng:** Client tối thiểu Intel UHD 620 / 8 GB RAM (`Low 720p 30–45 FPS`, `≤ 2.2 GB RAM`, Texture `≤ 400 MB`, `maxServerMagicZones = 8`); Dev RTX 3060 / 32 GB RAM (`High 1080p 60+ FPS`).
   - **Mỹ thuật Vương Quốc:** Cầu vòm đá nhiều nhịp (Multi-arch Viaduct), đá vôi kem `#DDD7C7`, mái chóp xanh đá phiến `#4C5F70`, đồi cỏ rêu + 30% tán cây hoa hồng phấn `#E59FB0` (nhân `_BaseColor`, 0 MB VRAM thêm), 6 khối núi tuyết hậu cảnh (`VistaLandmarks`, `Far Clip ≥ 350 m`).
+  - **2026-12-21 — Luật làm model 3D:** Đã lưu bản rút gọn (ngân sách, quy trình Tripo/Charakuru/Blender/Unity, rig/xương lắc, lớp nền chống chạm, cổng `G0–G6`) tại `projects/model-3d-rules.md`.
 
 ---
 ## Lịch sử giai đoạn UE 5.8 cũ (lưu trữ tham khảo)
