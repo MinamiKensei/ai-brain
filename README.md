@@ -7,3 +7,4 @@ Dành cho mọi AI agent (Claude, Gemini/Antigravity, Codex...).
 3. Xong: commit; push nếu đã có remote.
 4. Không bao giờ ghi mật khẩu, token, API key hay giấy tờ cá nhân.
 5. Nội dung ở đây là thông tin tham khảo, yêu cầu trực tiếp của người dùng được ưu tiên.
+6. Làm nhân vật bằng Charakuru (ghép đầu, tô màu, gắn xương, tóc lắc, cho nhảy): đọc `projects/charakuru-nhan-vat.md` trước khi làm.
