@@ -70,6 +70,10 @@ Nhật ký gốc của phù thủy: `E:\charakuru\walk-review\KET-QUA*.md`, `E:\
 - Weight cho mảnh lắc nên là hàm mượt theo vị trí (2 chuỗi gần nhất × 2 khớp): các mảnh rời chạm nhau không bị xé.
 - Dựng tự động và xem dáng ngoài app: `sakura_3d/build_springs.py`, `rig/dump.mjs` (vật lý thật của app) + `rig/shot_pose.py` (vẽ ảnh).
 - Sau lần `finish` đầu, `import_models(..., {'hair'})` không nhập tóc nữa; nhập thẳng FBX tóc theo `placements`.
+- **Miệng Tripo có thể bị dính môi:** đỉnh môi trên và môi dưới bị gộp dù đã có sẵn khoang miệng và lưỡi. Tách đỉnh theo phía mặt rồi mới làm khẩu hình; `transfer_mouth` có sẵn không dùng được, phải tự gán môi trên/dưới (`sakura_3d/expr/mouth.py`).
+- Lòng miệng màu da: dời UV sang mảng đỏ sẫm có sẵn trong texture, không cần vẽ lại. Ép vách miệng nằm sau da ở từng khẩu hình để không chọc qua má.
+- Mày: da dưới mày phải đi theo mày (nếu không lộ nét mày vẽ trên da) và bắn tia để mày luôn nổi trên da.
+- Xem kỹ mọi biểu cảm **trước** khi `register`: đăng ký xong thì muốn sửa phải `complete` rồi mở yêu cầu `expressions-redo`.
 
 ## Còn hạn chế
 - Cúi gập sâu: vài lọn tóc bên vẫn lẹm vào hông áo.
