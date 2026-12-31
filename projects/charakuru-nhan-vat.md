@@ -65,6 +65,11 @@ Nhật ký gốc của phù thủy: `E:\charakuru\walk-review\KET-QUA*.md`, `E:\
 - Lệnh `place` không chỉnh trước–sau: nhìn từ hông rồi tự lùi đầu cho khớp cổ (Sakura lùi `3.4 cm`).
 - Tripo không còn trả `model_url`; dùng `tripo_export_model` (fbx, blender, embedded).
 - Credit thật tới hết texture: khoảng `580` (lưới, tách, UV `300`; ảnh mẫu `180`; texture khoảng `100`).
+- **Bước `weights` nâng tay lên chữ T nhưng mảnh lắc (tay áo) bị bỏ lại**, cánh tay chọc khỏi ống. Tính phép xoay của cánh tay (so lưới trước/sau) rồi áp cho tay áo.
+- Váy dài: `16` chuỗi × `6` khớp, collider chân `0.092–0.098`, hitRadius `0.04` thì chân không chọc khi nhảy (`12 × 4` thì chọc). Xóa chân phía trên gấu và cánh tay trong ống tay áo.
+- Weight cho mảnh lắc nên là hàm mượt theo vị trí (2 chuỗi gần nhất × 2 khớp): các mảnh rời chạm nhau không bị xé.
+- Dựng tự động và xem dáng ngoài app: `sakura_3d/build_springs.py`, `rig/dump.mjs` (vật lý thật của app) + `rig/shot_pose.py` (vẽ ảnh).
+- Sau lần `finish` đầu, `import_models(..., {'hair'})` không nhập tóc nữa; nhập thẳng FBX tóc theo `placements`.
 
 ## Còn hạn chế
 - Cúi gập sâu: vài lọn tóc bên vẫn lẹm vào hông áo.
