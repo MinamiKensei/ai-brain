@@ -25,6 +25,18 @@ Cập nhật: `2026-12-21` (rút gọn từ tài liệu 26 trang *"Bộ luật l
 5. **Báo credit Tripo ước tính và chờ người dùng đồng ý trước mỗi lệnh tốn credit.** Ghi `task ID` vào `LICENSE.md`.
 6. Không cài plugin, gói Unity, phần mềm khi chưa được đồng ý. Không ghi đè file trong `ArtSource/`; luôn lưu phiên bản mới (`_v001`, `_v002`...).
 
+### Đo hình bằng OpenCV khi có ảnh mẫu *(thêm 2026-12-31, chưa chạy thử trong dự án)*
+Áp dụng khi dựng/sửa model theo ảnh mẫu, để sửa theo số đo thay vì ước lượng bằng mắt. Bổ sung cho `model_check.py`, không thay danh sách kiểm tra cuối.
+1. **Trước khi sửa:** gom đủ ảnh mẫu (trước, nghiêng, sau; video xoay nếu có). Chừa riêng 2–3 góc/ánh sáng **không dùng khi sửa**, chỉ để nghiệm thu.
+2. **Cố định** camera, tiêu cự, độ phân giải, ánh sáng, tư thế; căn ảnh render khớp ảnh mẫu. Lệch thì kiểm tra **tư thế trước, hình khối sau**.
+3. **Mỗi vòng sửa**, script Python tự làm trên máy: tách bóng đen trắng, tính `IoU` và độ lệch viền; bản đồ nhiệt chỗ lệch; cắt phóng to chỗ lỗi trước/sau; ghép 4 góc (trước, 45°, nghiêng, sau).
+4. **Sửa chính model.** Cấm đổi camera hay che chỗ lỗi để tăng điểm.
+5. Chỉ giữ bản mới khi chỗ cần sửa tốt lên **và** góc khác không xấu đi. `IoU` chỉ đo viền ngoài: mặt, tóc, vải vẫn phải xem ảnh cận cảnh.
+6. **Tiết kiệm token:** AI chỉ xem 1–2 ảnh ghép mỗi vòng; đặt trước số vòng tối đa, hết vòng mà chưa đạt thì dừng và báo.
+7. Cần `opencv-python` (máy chưa cài lúc 2026-12-31): hỏi người dùng trước khi cài. Lưu ảnh render, ảnh đo và số đo từng vòng.
+
+Nguồn: [路遥](https://x.com/JamesDa55049936/status/2137798269770076571), [すしさん](https://x.com/mamesiva64/status/2137788108565606713).
+
 ## Lưới
 - Metric, `Unit Scale 1.0`, apply transform, gốc ở giữa hai bàn chân / giữa đáy prop. Nhân vật quay về `-Y` trong Blender (`+Z` Unity).
 - Merge by Distance, xóa mặt bên trong khuất, không còn cạnh `non-manifold`, normal hướng ra ngoài.
