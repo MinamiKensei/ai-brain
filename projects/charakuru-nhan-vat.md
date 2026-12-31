@@ -76,6 +76,8 @@ Nhật ký gốc của phù thủy: `E:\charakuru\walk-review\KET-QUA*.md`, `E:\
 - Xem kỹ mọi biểu cảm **trước** khi `register`: đăng ký xong thì muốn sửa phải `complete` rồi mở yêu cầu `expressions-redo`.
 - **Đưa VRM vào Unity:** đừng dùng thẳng prefab của file `.vrm` (texture 4096 không nén, 576 MB trong Editor; 14 mesh rời). Dựng prefab riêng bằng `Sakura_Thu/Assets/Sakura/Editor/SakuraBuild.cs`: gộp 1 mesh, vật liệu `PMC/ToonFlat`, texture BC1/BC7, giữ đủ biểu cảm và xương lắc.
 - Project Unity mới mà vật liệu URP bị hồng khi build: kiểm tra `GraphicsSettings.currentRenderPipeline` trước, đừng nghi shader.
+- **Chân chọc qua váy dài:** phóng to va chạm chân không đủ vì chân rẽ vải sang hai bên. Cách trị: (1) mỗi dải váy có bộ va chạm chân riêng, tâm lùi vào trong `0.2 m` để luôn đẩy vải ra ngoài; (2) gốc mỗi dải xoay theo đùi `80%` bằng `VRMC_node_constraint` (chạy được cả Charakuru lẫn UniVRM). Mẫu: `sakura_3d/rig/patch.py`, hàm `follow`.
+- Đo chân lọt váy trên cả bài nhảy bằng `sakura_3d/rig/poke.py`, thử thêm chuyển động khác với bài dùng để chỉnh. Soi vài khung bằng mắt đã từng bỏ sót lỗi.
 
 ## Còn hạn chế
 - Cúi gập sâu: vài lọn tóc bên vẫn lẹm vào hông áo.
