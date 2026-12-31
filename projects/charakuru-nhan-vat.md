@@ -74,6 +74,8 @@ Nhật ký gốc của phù thủy: `E:\charakuru\walk-review\KET-QUA*.md`, `E:\
 - Lòng miệng màu da: dời UV sang mảng đỏ sẫm có sẵn trong texture, không cần vẽ lại. Ép vách miệng nằm sau da ở từng khẩu hình để không chọc qua má.
 - Mày: da dưới mày phải đi theo mày (nếu không lộ nét mày vẽ trên da) và bắn tia để mày luôn nổi trên da.
 - Xem kỹ mọi biểu cảm **trước** khi `register`: đăng ký xong thì muốn sửa phải `complete` rồi mở yêu cầu `expressions-redo`.
+- **Đưa VRM vào Unity:** đừng dùng thẳng prefab của file `.vrm` (texture 4096 không nén, 576 MB trong Editor; 14 mesh rời). Dựng prefab riêng bằng `Sakura_Thu/Assets/Sakura/Editor/SakuraBuild.cs`: gộp 1 mesh, vật liệu `PMC/ToonFlat`, texture BC1/BC7, giữ đủ biểu cảm và xương lắc.
+- Project Unity mới mà vật liệu URP bị hồng khi build: kiểm tra `GraphicsSettings.currentRenderPipeline` trước, đừng nghi shader.
 
 ## Còn hạn chế
 - Cúi gập sâu: vài lọn tóc bên vẫn lẹm vào hông áo.
