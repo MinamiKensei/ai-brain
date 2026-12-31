@@ -57,6 +57,15 @@ Nhật ký gốc của phù thủy: `E:\charakuru\walk-review\KET-QUA*.md`, `E:\
 - Script sinh ra bản cuối phải tự kiểm (`assert`). Bản cuối phải đo lại, không tin số của bản nháp.
 - Đưa file vào app: đối chiếu hash `project.json` trước khi ghi, sao lưu, kiểm sha256 mọi file, giữ nguyên bước hiện tại của người dùng.
 
+## Kinh nghiệm từ Sakura (2026-12-31, `D:\học tập\sakura_3d`)
+- **Ảnh mẫu texture AI vẽ hay lệch khung lưới 5–15%** dù nhìn tưởng khớp. Đo IoU viền rồi co/dịch cho khớp trước khi gửi Tripo (áo `0.67 → 0.96`): `sakura_3d/align_ref.py`.
+- Điểm đo thấp thì chồng viền lưới lên ảnh mà xem, đừng vội cho là phép đo sai.
+- **Vá lưới sau khi tách mảnh, trước khi phân loại**: sửa FBX đã tách rồi nhận lại bằng `"file"` của `tripo-receive.mjs`. Tay áo furisode hở hai lớp thì khép mép bằng độ dời chỉ phụ thuộc (x, z) để giữ độ dày vải.
+- Sửa ảnh trong FBX bằng Blender: phải nạp ảnh mới thay vào node, chỉ `pack()` lại thì ảnh cũ vẫn bị nhúng.
+- Lệnh `place` không chỉnh trước–sau: nhìn từ hông rồi tự lùi đầu cho khớp cổ (Sakura lùi `3.4 cm`).
+- Tripo không còn trả `model_url`; dùng `tripo_export_model` (fbx, blender, embedded).
+- Credit thật tới hết texture: khoảng `580` (lưới, tách, UV `300`; ảnh mẫu `180`; texture khoảng `100`).
+
 ## Còn hạn chế
 - Cúi gập sâu: vài lọn tóc bên vẫn lẹm vào hông áo.
 - Tóc không va với đuôi.
